@@ -2,8 +2,8 @@ class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
         
-        int l = 0;
         int r = 0;
+        int l = 0;
         map<char,int> mpp;
         int maxi = 0;
 
@@ -19,5 +19,4 @@ public:
         }
         return maxi;
     }
-
 };
